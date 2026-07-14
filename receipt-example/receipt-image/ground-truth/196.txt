@@ -1,0 +1,25 @@
+Studio 
+Showde
+
+INVOICE TO :
+Eleanor Fitzgerald
+7052 Saint Andrews Dr
+Ypsilanti, Michigan(MI), 48197
+
+Invoice
+
+No.56783213
+Invoice Date 18/12/2021
+
+Service		QTY	PRICE	TOTAL
+Webinar		1	$200	$200
+Logo		1	$300	$300
+Illustration	1	$100	$100
+Infographic	1	$100	$100
+Banner		1	$100	$100
+Brochure	1	$100	$100
+
+Sub-total: $900
+Tax: 20
+Total: $920
+s

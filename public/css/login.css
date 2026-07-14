@@ -1,0 +1,75 @@
+body{
+    font-family: 'Montserrat', sans-serif;
+    background-color: #DCE9E2;
+    background-image: url('/image/wallpaper.png');
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-size: 100% 100%;
+}
+
+.login{
+    width: 30%;
+    margin: 0 auto;
+    margin-top: 10%;
+    background-color: white;
+}
+
+.login-img{
+    width: 100%;
+    height: 200px;
+}
+
+.input-box{
+    width: 80%;
+    margin: auto;
+}
+
+input[type=text] {
+    font-family: 'Montserrat', sans-serif;
+    box-sizing:border-box;
+    border: none;
+    background-color: #DCE9E2;
+    color: black;
+    width: 100%;
+    height: 50px;
+}
+
+input[type=password] {
+    font-family: 'Montserrat', sans-serif;
+    box-sizing:border-box;
+    border: none;
+    background-color: #DCE9E2;
+    color: black;
+    width: 100%;
+    height: 50px;
+}
+
+.remember-me{
+    padding-left: 3%;
+    position: absolute;
+}
+
+.forgot-password{
+    float: right;
+    padding-right: 12%; 
+    font-size: 14px;
+}
+
+.login-btn{
+    width: 50%;
+    margin: auto;
+}
+
+.login-btn input{ 
+    font-family: 'Montserrat', sans-serif;
+    width: 100%;
+    height: 40px;
+    background-color: #DCE9E2;
+    border: none;
+}
+
+.sign-up{
+    width: auto;
+    margin-left:31%;
+    font-size: 13px;
+}

@@ -1,0 +1,24 @@
+INVOICE
+
+No.123/456/789-0
+January 2nd, 2022
+
+Invoice To:
+Henrietta Mitchell
+115 Custard Ct
+Pahokee, Florida(FL), 33476
+DESCRIPTION	QTY	PRICE	AMOUNT
+Pencil		2	$25.00	$50.00
+Chair		1	$25.00	$25.00
+Desk		1	$25.00	$25.00
+
+SUB TOTAL $100.00
+DISCOUNT $15.00
+TOTAL $115.00
+
+Terms & Conditions
+Please send payment within
+30 days of receiving this
+invoice. There will be 5%
+interest charge per month
+on late invoice.

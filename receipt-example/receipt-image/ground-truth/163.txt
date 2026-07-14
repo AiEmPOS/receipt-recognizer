@@ -1,0 +1,27 @@
+INVOICE
+Invoice no: 2021.034
+Date: 8 August 2021
+ACT. NAME: RUFUS STEWART
+ACT. NO.5440 0777 6997
+
+Gym Elite
+Gain Muscle
+
+Issued To:
+Cia Rodriguez
+90 County Rd
+Daingerfield, Texas(TX), 75638
+
+DESCRIPTION PRICE QTY AMOUNT
+DUMBBELL $20.00 01 $20.00
+STAIR MILL $ 20.00 01 $20.00
+ROWING MACHINE $20.00 01 $20.00
+TREADMILL $20.00 01 $20.00
+
+GRAND TOTAL $80.00
+TERMS & CONDITIONS
+Payment terms are usually stated on the
+invoice. These may specify that the buyer has
+a maximum number of days in which to pay
+and is sometimes offered a discount if paid
+before the due date.

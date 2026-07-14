@@ -1,0 +1,31 @@
+INVOICE
+
+Invoice Date:
+27 April 2021
+
+Borcelle
+Design Studio
+
+Invoice to:
+OLIVIA WILSON
+14478 Wire Rd
+Cottondale, Alabama(AL), 35453
+
+Due Date:
+6 June 2021
+
+DESCRIPTION SUBTOTAL
+Logo Design $100.00
+Website Design $100.00
+Font Design $2000.00
+Social Media Design $300.00
+
+TOTAL $2500.00
+
+SEND PAYMENT TO
+Bank No: 123-456-7890
+Bank Name: Studio Shodwe
+
+CONTACT
+hello@reallygreatsite.com
++123-456-7890

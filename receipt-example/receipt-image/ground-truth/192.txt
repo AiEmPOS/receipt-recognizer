@@ -1,0 +1,32 @@
+LARANANA
+Flower Shop
+10823 Abby Ln
+Hanford, California(CA), 93230
+
+INVOICE
+
+To :
+Daniel Gallego
+47099 22nd Hwy
+Saint Amant, Louisiana(LA), 70774
+
+Invoice No
+378970-12345
+Invoice Date
+January 2, 2022
+
+Payment Method
+Bank name : reallygreatsite
+Account No :1234567890
+
+Description 	Qty	Price	Total
+Rose		1	$50	$50
+Jasmine		1	$50 	$50
+Tulips 		1	$50 	$50
+Edelweiss 	1	$50 	$50
+
+Sub Total : $200
+Tax : $5
+Total: $205
+
+Thank you for purchase!

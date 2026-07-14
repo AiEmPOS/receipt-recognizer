@@ -1,0 +1,38 @@
+Hanover and Tyke
+CREATIVE STUDIO 
+
+INVOICE
+
+Invoice to :
+Claudia Alves
+141 Mather St #3
+Syracuse, New York(NY), 13203
+
+Invoice No:5467456789
+Date :11/01/2022
+
+Payment Status :
+SUCCESS
+
+Description Qty Price Total
+Flyer Design 2 $50 $100
+Logo Design 1 $50 $50
+Website Design 1 $50 $50
+Cover Design 2 $50$100
+
+Sub Total : $300
+Tax : $10
+Total: $310
+
+Payment Method :
+Bank Name : reallygreatsite
+Account No :123/456/7890
+
+Terms and Conditions :
+Please send payment within 30 days of
+receiving this invoice. There will be 10%
+interest charge per month on late
+invoice.
+
+Mariana Napolitani
+Executive Finance

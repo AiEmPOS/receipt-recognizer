@@ -1,0 +1,26 @@
+Ingoude Company
+
+TO:
+CIA RODRIGUEZ
+9131 W Cool Hill Rd Providence Forge, Virginia(VA), 23140
++804966-5182
+hello@reallygreatsite.com
+
+IC-1121-004312
+March 12,2020
+
+DESCRIPTION			PRICE	QTY	PRICE 
+Site Work			$5,000	1	$5,000
+Wrought Iron Fencing		$125	100	$5,000
+Fencing Installation & Labor	$50	200	$20,000
+Excavation			$4,500	1	$4,500
+Heating Material		$250	1	$250
+
+Sub-Total $24,750
+Tax 0%
+Total $24,750
+
+PAYMENT INFO
+Bank Name: Really Great Bank
+Account No: 123 456 7890
+Due: December 26,2020

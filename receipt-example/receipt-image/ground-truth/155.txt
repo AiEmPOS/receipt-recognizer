@@ -1,0 +1,35 @@
+LICERIA & CO. 
+
+INVOICE
+
+INVOICE TO :
+JONATHAN PATTERSON
+337 N 1st St
+Troy, Kansas(KS), 66087
+
+Invoice Date: 01/02/2021
+Due Date: 10/02/2021
+Invoice No : 4561-099
+
+ITEM DESCRIPTION QTY UNIT PRICE TOTAL
+Storybook 1 $120 $120
+Magazine 4 $100 $400
+Notebooks 2 $220 $440
+Comic 5 $55 $275
+Mobile Kit Template 2 $250 $500
+
+Sub-total : $1,735
+Tax: $55
+Total: $1,680
+
+Payment Method :
+Bank Name : Reallygreatsite
+Account No:1234567890
+
+Terms & Condition/Notes:
+Lorem ipsum dolor sit amet, consectetur
+adipiscing elit. Nullam euismod dolor at
+nunc euismod, malesuada mollis nisi
+aliquam. Suspendisse velit arcu.
+
+Thank you for your business

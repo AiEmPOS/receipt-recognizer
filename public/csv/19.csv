@@ -1,0 +1,2 @@
+issuer_name,issuer_branch,issuer_tax_id,issuer_phone1,issuer_address1,issuer_address2,issuer_province,issuer_postcode,cust_name,cust_branch,cust_tax_id,cust_phone1,cust_address1,cust_address2,cust_province,cust_postcode,rec_receipt_no,rec_issuedate,rec_duedate,rec_total,rec_vat,rec_net_total,rec_image
+"Salford Co., Ltd",0001,3895088395135,0625133411,"98 Escent Condominium Rd, Fa Ham,",Mai ,,50000,"Το: BENJAMIN, INC .",0,9139982213150,081365603,"9 Nong Sim Road, Borabue District,",,Maha Sarakham,44130,0204202020501,2020-04-02,2020-10-30,125.0,8.75,133.75,/upload/19.png

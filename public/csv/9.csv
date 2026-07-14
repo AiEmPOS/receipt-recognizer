@@ -1,0 +1,2 @@
+issuer_name,issuer_branch,issuer_tax_id,issuer_phone1,issuer_address1,issuer_address2,issuer_province,issuer_postcode,cust_name,cust_branch,cust_tax_id,cust_phone1,cust_address1,cust_address2,cust_province,cust_postcode,rec_receipt_no,rec_issuedate,rec_duedate,rec_total,rec_vat,rec_net_total,rec_image
+From: Wardiere Inc,0011,2406215847022,0996731002,"499 Moo 5 Klang Wiang Rd, Rim Kok,","District,",Chiang Mai,50200,To: Gemini Pvt Ltd,0001,3967260444155,,"35 Huay Kaew Soi 3 Road, Suthep, Mueang",,,,1354610662,2021-05-02,2021-11-30,315.0,22.05,337.05,/upload/9.png

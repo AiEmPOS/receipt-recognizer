@@ -1,0 +1,68 @@
+body {
+  font-family: "Montserrat", sans-serif;
+  background-color: #dce9e2;
+}
+
+.logo {
+  position: absolute;
+}
+
+.Intro {
+  margin-top: 5%;
+  padding-left: 5%;
+  padding-right: 60%;
+  position: absolute;
+  z-index: 2;
+}
+
+.Intro p {
+  padding-right: 10px;
+}
+
+.upload-receipt {
+  background-color: #fdf9f6;
+  position: relative;
+  display: flex;
+  width: 20%;
+  border-radius: 10px;
+  left: 70%;
+  padding: 1%;
+  margin-top: 3%;
+  z-index: 3;
+}
+
+.template {
+  background-color: #fdf9f6;
+  position: relative;
+  display: flex;
+  width: 20%;
+  border-radius: 10px;
+  left: 60%;
+  padding: 1%;
+  margin: 3% 0px;
+  z-index: 3;
+}
+
+.receipt-collection {
+  background-color: #fdf9f6;
+  position: relative;
+  display: flex;
+  width: 20%;
+  border-radius: 10px;
+  left: 70%;
+  padding: 1%;
+  z-index: 3;
+}
+
+.image-bill{
+  position: fixed;
+  bottom: -4%;
+  right: 65%;
+  z-index: 1;
+}
+
+.image-bill img {
+  padding-top: 0%;
+  width: 680px;
+  height: 500px;
+}

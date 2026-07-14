@@ -1,0 +1,31 @@
+FRADEL AND SPIES
+500 E Lake Dr
+Taylor, Texas(TX), 76574
+512-352-3789
+
+INVOICE
+Invoice Date: 2 April 2021
+Due Date: 10 April 2021
+
+Invoice To:
+CHAD GIBBONS
+1100 Pondella Rd #601 N
+North Fort Myers, Florida(FL), 33903
+
+ITEM DESCRIPTION PRICE QTY SUBTOTAL
+Logo Design $30.00 1 $30.00
+Website Design $45.00 1 $45.00
+Name Card $10.00 2 $20.00
+Social Media Template $15.00 20 $300.00
+
+SUBTOTAL $395.00
+TAX $39.00
+TOTAL $434.00
+
+Send Payment To:
+FRADEL AND SPIES
+123-456-7890
+
+Thank you for your purchase!
+
+Fradel and Spies

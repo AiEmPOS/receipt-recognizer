@@ -1,0 +1,23 @@
+INGOUDE
+COMPANY
+
+TAX INVOICE
+JACQUELINE THOMPSON
+2044 Pleasant Hill Rd
+Pleasant Hill, California(CA), 94523
+Date Issued: 20 Dec '2021
+Invoice No: 124568345
+
+Warner & Spencer
+345 County 071 Rd
+Jasper, Texas(TX)
+75951
+
+Description			PRICE 	QTY 	TOTAL
+Site Work 			$5,000 	1 	$5,000
+Wrought Iron Fencing 		$125 	100 	$5,000
+Fencing Installation & Labor 	$50 	200 	$10,000
+Excavation 			$4,500 	1	$ 4,500
+Heating Material 		$250 	1	$250
+
+TOTAL DUE $24,750

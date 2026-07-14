@@ -1,0 +1,21 @@
+INVOICE
+
+Invoice to :
+Anna Kartina Marlina
+125 Blenheim Ave
+Mount Ephraim, New Jersey(NJ), 08059
+
+Invoice Date
+25/12/2021
+Invoice No
+678902322129
+
+Description		Qty	Price	Total
+Dress			2	$100	$200
+Short Pants		1	$100	$100
+Thsirt Flannel		1	$200	$200
+Crewneck Crop		1	$150	$150
+
+Sub Total $650
+Tax	$50
+Total	$700	

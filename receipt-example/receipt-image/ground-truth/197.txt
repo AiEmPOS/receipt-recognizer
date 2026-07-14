@@ -1,0 +1,26 @@
+INVOICE
+
+Wardiere Inc.
+
+Invoice to :
+Estelle Darcy
++123-456-7890
+Po Box 79
+Ararat, Virginia(VA), 24053
+
+Invoice No :
+128904327890
+Invoice Date :
+02.05.2021
+
+Service			Qty	Price	Total
+Wreaths			1	$120	$240
+Wedding Stage		2	$200	$400
+Wedding Photographer	5	$100	$500
+Wedding Decoration	1 	$100	$100
+
+Sub-total: $1,240
+Tax : $10
+Total: $1,300 
+
+Thank you for purchase!

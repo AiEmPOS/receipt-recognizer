@@ -1,0 +1,29 @@
+INVOICE
+PAUCEK AND LAGE
+
+INVOICE TO:
+DANIEL GALLEGO
+1609 Summit Dr
+Waynesboro, Virginia(VA), 22980
+540-943-2187
+
+Invoice Date: 10/10/2021
+Invoice Number: SC/146.IX.25
+
+
+
+PRODUCT 			PRICE 	QTY 	TOTAL
+Site Work 			$5,000 	1 	$5,000
+Wrought Iron Fencing 		$125 	100 	$5,000
+Fencing Installation & Labor 	$50 	200 	$10,000
+Excavation 			$4,500 	1	$ 4,500
+Heating Material 		$250 	1	$250
+
+sub-total $24,750
+tax $0
+TOTAL $24,750
+
+PAYMENT INFORMATION:
+Bank Name: Paucek and Lage
+Account Number: 123-456-7890
+Email: hello@reallygreatsite.com

@@ -1,0 +1,31 @@
+Fradel and Spies
+Your Business Partner 
+
+INVOICE
+
+INVOICE TO :
+DONNA STROUPE
+ADDRESS
+14340 60th Hwy
+Guston, Kentucky(kY), 40142
+
+Invoice No :123456756777
+Date : 12/07/2021
+
+Description Qty Price Total
+Cheese Brownies 2 $120 $240
+Lemon Roll Sponge 4 $100 $400
+black forest 2 $120 $240
+Chicken Pie 3 $130 $390
+Chocolate Muffin 2 $120 $240
+
+Payment Method :
+Studio Shodwe
+Bank Code :1234567890
+Account No : 1234567890
+
+Sub-total : $1,510
+Tax : $10
+Total : $1,520
+
+Thank you for purchase!

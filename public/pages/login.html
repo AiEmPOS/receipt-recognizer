@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>Login Page</title>
+    <link rel="stylesheet" href="/css/login.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300&display=swap" rel="stylesheet"
+    />
+  </head>
+
+  <body>
+    <div class="login">
+      <form action="/login" method="post">
+        <img class="login-img" src="/image/login.jpg" alt="">
+        <h1 style="padding-left: 15px;">Login</h1>
+        <div class="input-box">
+          <input class="email" type="text" name="email" placeholder=" Email Address" required>
+        </div>
+        <br>
+        <div class="input-box">
+          <input class="password" type="password" name="password" placeholder=" Password" required>
+        </div>
+        <br>
+        <div class="remember-me">
+          <input type="checkbox" name="remember-me" value="None" id="remember-me">
+          <label for="remember" style="font-size: 14px;">Remember Me</label>
+        </div>
+        <a class="forgot-password" href="">Forgot password?</a>
+        <br> <br> <br>
+        <div class="login-btn">
+          <input type="submit" value="Login">
+        </div>
+        <br>
+        <div class="sign-up">
+          Don't have an account?
+          <a href="/register" style="color: #DF5E00;">
+            Sign up
+          </a>
+        </div>
+        <br>
+      </form>
+    </div>
+  </body>
+</html>

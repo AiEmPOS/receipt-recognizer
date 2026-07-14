@@ -1,0 +1,27 @@
+INVOICE
+
+Invoice No: 97585-12345
+Date : 02 May, 2021
+
+
+Invoice to :
+Cahaya Dewi
+17 Burrington Hts
+Conneaut, Ohio(OH), 44030
+
+Description	Qty	Price	Total
+Blash On	2	$50	$100
+Lip Gloss	1	$50	$50
+Eye Liner	1	$50	$50
+Foundation 	2	$50	$100
+
+Sub Total : $300
+Tax : $10
+Total: $310
+
+Payment Method
+Bank Name : reallygreatsite
+Account No: 1234567890
+
+Thank you  for purchase!
+

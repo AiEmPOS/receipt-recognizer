@@ -1,0 +1,38 @@
+forlearning-266508-edf3c3b34c38.json
+plan.txt
+
+# secrets - never commit
+.env
+*.env
+*-service-account*.json
+senior-project-*.json
+
+# dependencies - regenerate with npm install
+node_modules/
+
+# python bytecode caches
+__pycache__/
+*.pyc
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+.idea/
+
+# generated output, not source
+output/
+temp.json
+nodemon
+
+# large training/example datasets - fetch separately, don't version control
+receipt-example/
+receipt-example.zip
+Create receipt.zip
+
+# runtime-generated uploads and exports - accumulates real user data
+public/upload/*
+!public/upload/.gitkeep
+public/pdf/*
+!public/pdf/.gitkeep
+public/csv/*
+!public/csv/.gitkeep

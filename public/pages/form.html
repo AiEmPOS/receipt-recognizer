@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+
+<head>
+    <html lang="en">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Form</title>
+    <link rel="stylesheet" href="/css/form.css">
+    <link rel="stylesheet" href="/css/navbar.css">
+    <link rel="stylesheet" href="/css/btn.css">
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.4.1/css/bootstrap.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500&display=swap" rel="stylesheet">
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.4.1/jquery.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.16.0/umd/popper.min.js"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.4.1/js/bootstrap.min.js"></script>
+    <script src="/js/form.js"></script>
+    <script src="/js/nav-login-status.js"></script>
+</head>
+
+<script>
+    function openNav() {
+        document.getElementById("SideBar").style.width = "250px";
+        document.getElementById("main").style.marginLeft = "250px";
+    }
+
+    function closeNav() {
+        document.getElementById("SideBar").style.width = "0";
+        document.getElementById("main").style.marginLeft = "0";
+    }
+</script>
+
+<body>
+    <div class="navbar">
+        <nav>
+          <div class="logo">
+            <img class="Nitro" src="/image/logo.png" alt="Logo" />
+          </div>
+          <ul>
+            <!--bold style and add link (xxxxx.html)-->
+            <div id="login-components">
+            </div>
+    
+            <li>
+              <a href="/collection"><b>Receipt Collection</b></a>
+            </li>
+            <li>
+              <a href="/create-template"><b>Template</b></a>
+            </li>
+            <li>
+              <a href="/upload"><b>Upload Receipt</b></a>
+            </li>
+            <li>
+              <a href="/home"><b>Home Page</b></a>
+            </li>
+          </ul>
+        </nav>
+      </div>
+
+    <section>
+        <div class="row">
+
+            <div class="column" style="background-color: #FDF9F6;">
+                <div id="main">
+                    <h4 style="letter-spacing: 2px; font-size: 32px;">Create Full Tax Invoice</h4>
+                    <div id="SideBar" class="sidebar">
+                        <a href="javascript:void(0)" class="closebtn" onclick="closeNav()">×</a>
+                        <h3>&nbsp;&nbsp;Explore</h3>
+                        <a href="#docInfo">Document Information</a>
+                        <a href="#supDetail">Supplier Details</a>
+                        <a href="#custDetail">Customer Details</a>
+                        <a href="#goods">Goods / Services</a>
+                        <a href="#amountVat">Amount and Vat</a>
+                    </div>
+                    <button class="openbtn" onclick="openNav()">☰</button>
+                </div>
+            </div>
+            <div class="column" style="background-color: #FDF9F6;">
+                <form id="scan-form" action="/">
+                    <div class="tab">
+                        <h2 id="docInfo">Document Information</h2>
+                        <div class="form-group">
+                            <label for="inv-no">Invoice Number</label>
+                            <input type="text" class="form-control" id="inv_no" name="inv_no" value="-- Auto Generate --" readonly><br>
+                            <label for="inv-type">Invoice Type</label>
+                            <input type="text" class="form-control" id="inv_type" name="inv_type" value="Full Tax Invoice" readonly>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group col-md-6">
+                                <label for="issuedate">Issue Date</label>
+                                <input type="date" class="form-control" id="issue_date" name="issue_date">
+                            </div>
+                            <div class="form-group col-md-6">
+                                <label for="duedate">&nbsp;Due Date</label>
+                                <input type="date" class="form-control" id="due_date" name="due_date">
+                            </div>
+                            <div class="form-group col-md-6">
+                                <label for="rev-num">Receipt Number</label>
+                                <input type="text" class="form-control" id="rev_num" name="rev_num">
+                            </div>
+                            <div class="form-group col-md-6">
+                                <label for="ref">&nbsp;Reference</label>
+                                <input type="text" class="form-control" id="ref" name="ref">
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="category">Category</label>
+                            <input type="text" class="form-control" id="category" name="category"><br>
+                        </div>
+
+                        <h2 id="supDetail">Supplier Details</h2>
+                        <div class="form-group">
+                            <label for="s_buz-name">Business Name</label>
+                            <input type="text" class="form-control" id="s_buz_name" name="s_buz_name"><br>
+                            <label for="s_tax-no">Supplier Tax payer Number</label>
+                            <input type="text" class="form-control" id="s_tax_no" name="s_tax_no">
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group col-md-6">
+                                <label for="s_phone-1">Phone 1</label>
+                                <input type="text" class="form-control" id="s_phone_1" name="s_phone_1">
+                            </div>
+                            <div class="form-group col-md-6">
+                                <label for="s_phone-2">&nbsp; Phone 2</label><br>
+                                <input type="text" class="form-control" id="s_phone_2" name="s_phone_2">
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="s_fax">Fax</label>
+                            <input type="text" class="form-control" id="s_fax" name="s_fax"><br>
+                            <label for="s_email">Email</label>
+                            <input type="email" class="form-control" id="s_email" name="s_email">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="s_branch">Branch</label>
+                            <input type="text" class="form-control" id="s_branch" name="s_branch"><br>
+                            <label for="s_add1">Address 1</label>
+                            <input type="text" class="form-control" id="s_add_1" name="s_add_1"><br>
+                            <label for="s_add2">Address 2</label>
+                            <input type="text" class="form-control" id="s_add_2" name="s_add_2"><br>
+                            <label for="s_province">Province</label><br>
+                            <input type="text" class="form-control" id="s_province" name="s_province"><br>
+                            <label for="s_postcode">Post Code</label>
+                            <input type="text" class="form-control" id="s_post_code" name="s_post_code"><br>
+                        </div>
+
+                        <h2 id="custDetail">Customer Information</h2>
+                        <div class="form-group">
+                            <label for="c_buz-name">Business Name</label>
+                            <input type="text" class="form-control" id="c_buz_name" name="c_buz_name"><br>
+                            <label for="c_tax-no">Supplier Tax payer Number</label>
+                            <input type="text" class="form-control" id="c_tax_no" name="c_tax_no">
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group col-md-6">
+                                <label for="c_phone-1">Phone 1</label>
+                                <input type="text" class="form-control" id="c_phone_1" name="c_phone_1">
+                            </div>
+                            <div class="form-group col-md-6">
+                                <label for="c_phone-2">&nbsp; Phone 2</label>
+                                <input type="text" class="form-control" id="c_phone_2" name="c_phone_2">
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="c_fax">Fax</label>
+                            <input type="text" class="form-control" id="c_fax" name="c_fax"><br>
+                            <label for="c_email">Email</label>
+                            <input type="email" class="form-control" id="c_email" name="c_email"><br>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="c_branch">Branch</label>
+                            <input type="text" class="form-control" id="c_branch" name="c_branch"><br>
+                            <label for="c_add1">Address 1</label>
+                            <input type="text" class="form-control" id="c_add_1" name="c_add_1"><br>
+                            <label for="c_add2">Address 2</label>
+                            <input type="text" class="form-control" id="c_add_2" name="c_add_2"><br>
+                            <label for="c_province">Province</label>
+                            <input type="text" class="form-control" id="c_province" name="c_province"><br>
+                            <label for="c_postcode">Post Code</label>
+                            <input type="text" class="form-control" id="c_post_code" name="c_post_code"><br>
+                        </div>
+
+                        <div style="display: flex;">
+                            <h2 id="goods">Goods / Services</h2>
+                            <div style="width: 50%;"></div>
+                            <div class="add-row"><p>+</p></div>
+                        </div>
+                        
+                        <div class="items">
+                            <div class="form-group" style="display: flex;">
+                                <div class="row_no" id="row_no1">1</div>
+                                <input type="text" class="form-control description" id="description1" name="description" placeholder="Description">
+                                <input type="text" class="form-control qty" id="qty1" name="qty" placeholder="Qty">
+                                <input type="text" class="form-control unit" id="unit1" name="unit" placeholder="Unit Price">
+                                <input type="text" class="form-control net" id="net1" name="net" placeholder="Net Total">
+                            </div>
+                        </div>
+
+                        <h2 id="amountVat">Amount and Vat</h2>
+                        <div class="form-row">
+                            <div class="form-group col-md-6">
+                                <label for="subtotal">Subtotal</label>
+                                <input type="text" class="form-control" id="subtotal" name="subtotal"><br>
+                            </div>
+                            <div class="form-group col-md-6">
+                                <label for="discount">&nbsp; Discount</label>
+                                <input type="text" class="form-control" id="discount" name="discount"><br>
+                            </div>
+                            <div class="form-group col-md-6">
+                                <label for="new_subtotal">New Subtotal</label>
+                                <input type="text" class="form-control" id="new_subtotal" name="new_subtotal"><br>
+                            </div>
+                            <div class="form-group col-md-6">
+                                <label for="diff">&nbsp; Difference</label>
+                                <input type="text" class="form-control" id="diff" name="diff"><br>
+                            </div>
+                            <div class="form-group col-md-6">
+                                <label for="total">Total</label>
+                                <input type="text" class="form-control" id="total" name="total"><br>
+                            </div>
+                            <div class="form-group col-md-6">
+                                <label for="vat">&nbsp; Vat 7%</label>
+                                <input type="text" class="form-control" id="vat" name="vat"><br>
+                            </div>
+                            <div class="form-group col-md-6">
+                                <label for="nettotal">Net Total</label>
+                                <input type="text" class="form-control" id="nettotal" name="nettotal"><br>
+                            </div>
+                            <div class="form-group col-md-6">
+                                <label for="in_words">&nbsp; Net Total in words</label>
+                                <input type="text" class="form-control" id="in_words" name="in_words"><br>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="note">Note</label>
+                            <input type="text" class="form-control" id="note" name="note">
+                        </div>
+
+                        <div style="float:right;">
+                            <a href="#" class="btn open-modal" data-modal="#modal1">
+                                <button type="button" id="save-btn">Save</button>
+                            </a>
+                        </div>
+                        <div class="save-btn-modal" id="modal1">
+                            <div class='content'>
+                                <h1 class='title'>Saved</h1><br>
+                                <p>
+                                    You can find your receipt in the Receipt Collection
+                                </p>
+                                <a class='btn close-modal' data-modal="#modal1" href="">
+                                  <button type="button">Got it!</button>
+                                </a>
+                                <a class='btn' data-modal="#modal1" href="/collection">
+                                  <button type="button">Receipt Collection</button>
+                                </a>
+                            </div>	
+                        </div>
+                        <div style="text-align:center;margin-top:40px;">
+                            <span class="step"></span>
+                            <span class="step"></span>
+                            <span class="step"></span>
+                            <span class="step"></span>
+                        </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <script src="/js/btn.js"></script>
+    <!-- <script>
+        // var thisTab = 0
+        // displayTab(thisTab);
+
+        // function thisTab(n) {
+        //     var x = document.getElementsByClassName("tab");
+        //     x[n].style.display = "block";
+        // }
+
+        var currentTab = 0; 
+        showTab(currentTab); 
+
+        function showTab(n) {
+           
+            var x = document.getElementsByClassName("tab");
+            x[n].style.display = "block";
+           
+            if (n == 0) {
+                document.getElementById("prebtn").style.display = "none";
+            } else {
+                document.getElementById("prebtn").style.display = "inline";
+            }
+            if (n == (x.length - 1)) {
+                document.getElementById("nextbtn").innerHTML = "Submit";
+            } else {
+                document.getElementById("nextbtn").innerHTML = "Next";
+            }
+           
+            fixStepIndicator(n)
+        }
+
+        function nextPrev(n) {
+            var x = document.getElementsByClassName("tab");
+            if (n == 1 && !validateForm()) {return false;}
+            x[currentTab].style.display = "none";
+            currentTab = currentTab + n;
+            if (currentTab >= x.length) {
+                document.getElementById("scan-form").submit();
+                return false;
+            }
+            showTab(currentTab);
+        }
+
+        function validateForm() {
+
+            var x, y, i, valid = true;
+            x = document.getElementsByClassName("tab");
+            y = x[currentTab].getElementsByTagName("input");
+
+            for (i = 0; i < y.length; i++) {
+                if (y[i].value == "") {
+                    y[i].className += " invalid";
+                    valid = false;
+                }
+            }
+
+            if (valid) {
+                document.getElementsByClassName("step")[currentTab].className += " finish";
+            }
+            return valid;
+        }
+
+        function fixStepIndicator(n) {
+            var i, x = document.getElementsByClassName("step");
+            for (i = 0; i < x.length; i++) {
+                x[i].className = x[i].className.replace(" active", "");
+            }
+            x[n].className += " active";
+        }
+
+
+    </script> -->
+</body>

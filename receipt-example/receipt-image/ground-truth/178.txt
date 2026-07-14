@@ -1,0 +1,31 @@
+INVOICE
+
+Invoice to :
+Reese Miller
+(561) 993-0910
+235 NW 12th Ave
+South Bay, Florida(FL), 33493
+
+Invoice Date
+10/12/2021
+Invoice No
+35697789
+
+Description Qty Price Total
+Cat Food 2 $20  $40
+Pet Shampo 1 $10 $10
+Pet Milk 1 $40 $40
+Cat Snack 1 $20 $20
+
+Payment Method
+Paucek and Lage
+Bank Name : reallygreatsite
+Account No : 1234567890
+
+Sub Total : $110
+Tax : $20
+Total : $130
+
+Thank you for purchase!
+
+Shawn Garcia

@@ -1,0 +1,23 @@
+Yuya, Inc. 
+INVOICE
+
+Invoice to :
+Adeline Palmerston
+1004 Springfield Ave
+Urbana, Illinois(IL), 61801
+
+Invoice no : 77618
+Date : 12 August 2021
+
+Description Qty Price Total
+Web Design 2 $120 $240
+Logo Design 4$100 $400
+Flyer Design 2 $120 $240
+Facebook Banner 3 $130 $390
+Mobile Kit Template 2 $120 $240
+
+Sub-total : $1,510
+Tax : $10
+Total : $1,500
+
+

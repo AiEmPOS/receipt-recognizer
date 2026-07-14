@@ -1,0 +1,30 @@
+Invoice
+KEITHSON AND PARTNERS
+
+invoice to:
+CONNOR HAMILTON
+(706)745-3430
+Rocky Top Hts
+Blairsville, Georgia(GA), 30512
+
+Invoice Date : 10/10/2021
+Invoice Number :275896112
+
+PRODUCT PRICE QTY TOTAL
+Family photograph $1.50 3 $4.50
+Wedding Photograph $1.50 6 $9.00
+Personal Photograph $2.75 4 $11.00
+Personal Photograph $2.75 4 $11.00
+Album & Print $1.25 2 $2.50
+
+Sub-total $38.00
+Tax $2
+total $40.00
+
+payment information:
+Bank Name : Paucek and Lage
+Account Number : 123-456-7890
+Email : hello@reallygreatsite.com
+
+Estelle Darcy
+Sales Counter

@@ -1,0 +1,2 @@
+issuer_name,issuer_branch,issuer_tax_id,issuer_phone1,issuer_address1,issuer_address2,issuer_province,issuer_postcode,cust_name,cust_branch,cust_tax_id,cust_phone1,cust_address1,cust_address2,cust_province,cust_postcode,rec_receipt_no,rec_issuedate,rec_duedate,rec_total,rec_vat,rec_net_total,rec_image
+FROM: Jacketsy Pvt Ltd,0001,3433603637565,0872598802,"96 Thanon PhutthaMonthon Sai 2 Rd,","Mueang ,",Ratchaburi,70000,To: Barkclaw Pvt Ltd,0,6984916140582,0947615104,"328/199 Phetkasem Road Na Muang,",,,,79633903141,2020-07-11,2021-01-30,1100.0,77.0,1177.0,/upload/17.png

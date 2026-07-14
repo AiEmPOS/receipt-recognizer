@@ -1,0 +1,20 @@
+TATTE CLOTHING
+Invoice
+
+BILLED TO :
+Lorna Alvarado
+7506 Harvest Rd
+Prince George, Virginia(VA), 23875
+
+INVOICE NO. 1267903
+December 20, 2021
+
+DESCRIPTION		QTY	PRICE	TOTAL
+Flyer Design		1	$10	$10
+Business Card Design	3	$5	$15
+Invoice Design		2	$10	$20
+Logo Design		4	$4	$20
+
+Sub Total $65
+Tax $5
+Total $70

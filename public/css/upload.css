@@ -1,0 +1,107 @@
+* {
+  font-family: "Montserrat", sans-serif;
+  box-sizing: border-box;
+}
+body{
+  background-image: url(Image/bg.png);
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+section {
+    margin-top: 50px
+}
+
+table {
+  width: 90%;
+  font-size: 20px;
+  border-radius: 13px;
+  padding-top: 10px;
+  background-color: #FDF9F6;
+  border: 20px solid #FDF9F6;
+}
+
+.box-head input {
+  border-radius: 8px;
+  color: white;
+  background: #84855d;
+  font-size: 18px;
+  padding: 12px 50px;
+  border: none;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+}
+
+.box-head input:hover {
+  background-color: #dba469;
+  transition: background-color .8s;
+}
+
+.box-head input:active {
+  background-color: black;
+  transition: all 0.5s ease;
+}
+
+.THeader {
+    border-spacing: 0px;
+    border-radius: 15px;
+    border: 1px solid black;
+    color: black;
+    font-size: 24px;
+    height: 800px;
+    vertical-align: top;
+}
+
+.THeader input {
+  border-radius: 8px;
+  color: white;
+  background: #62836a;
+  font-size: 18px;
+  padding: 8px 15px;
+  border: none;
+  text-align: center;
+  text-decoration: none;
+  font-family: "Montserrat", sans-serif;
+}
+
+.THeader input:hover {
+  background-color: #91ad78;
+  transition: background-color .8s;
+}
+
+.THeader input:active {
+  background-color: black;
+  transition: all 0.5s ease;
+}
+
+.THeader input::-webkit-file-upload-button {
+  visibility: hidden;
+}
+
+.THeader input::before {
+  content: 'Browse';
+  display: inline-block;
+  border: 1px solid #999;
+  border-radius: 3px;
+  padding: 5px 8px;
+  outline: none;
+  white-space: nowrap;
+  cursor: pointer;
+  font-weight: 700;
+  font-size: 12pt;
+  position: absolute;
+}
+
+.THeader .space img{
+  padding-left: 18%;
+  width: 480px;
+  height: 285px;
+}
+
+.box-head {
+    color: black;
+    width: 100%;
+    text-align: left;
+    height: 70px;
+}

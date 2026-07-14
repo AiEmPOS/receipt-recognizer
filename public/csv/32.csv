@@ -1,0 +1,2 @@
+issuer_name,issuer_branch,issuer_tax_id,issuer_phone1,issuer_address1,issuer_address2,issuer_province,issuer_postcode,cust_name,cust_branch,cust_tax_id,cust_phone1,cust_address1,cust_address2,cust_province,cust_postcode,rec_receipt_no,rec_issuedate,rec_duedate,rec_total,rec_vat,rec_net_total,rec_image
+WOODIE INC.,0,9816974044324,0919732397,"2998/9 Rama 4 Rd, Khwaeng Bang Kapi, Khet","Huai Khwang, ,",Bangkok,10310,"Matcha Co,. Ltd.",0,1697441702690,0970605415,"607 Pracha Uthit Rd, Khwaeng Wang Thonglang,",,,,5329052049,2021-01-17,2021-07-30,1150.0,80.5,1230.5,/upload/32.png

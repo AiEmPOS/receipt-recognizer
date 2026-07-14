@@ -1,0 +1,44 @@
+.navbar {
+    display: block !important;
+}
+
+nav {
+    font-size: 20px;
+}
+
+nav ul {
+    font-size: 15px;
+    font-weight: 50;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    text-align: right;
+    list-style: none;
+    padding-top: 1.5%;  
+    padding-right: 3%; 
+}
+
+nav li {
+    float: right;
+}
+
+nav li a {
+    display: block;
+    padding: 10px 16px;
+    text-decoration: none !important;
+    color: black !important; /*font's color*/
+    transition: 0.5s;
+}
+
+nav li a:hover {
+    background-color:#FDF9F6; 
+}
+
+nav li a:active {
+    background-color: #FFF1E7; 
+    transition: all 0.5s ease;
+}
+
+.logo{
+    position: absolute;
+}

@@ -1,0 +1,27 @@
+Rimberio Co 
+
+INVOICE
+
+INVOICE TO :
+KIMBERLY NGUYEN
+2004 W Dewitt Henry Dr
+Beebe, Arkansas (AR), 72012
++882-757-501
+
+INVOIVE NO :
+17895005
+DATE :
+12/07/20121
+
+SERVICE				QTY	PRICE	TOTAL
+Logo Design			1	$120	$120
+Website Design			4	$120	$120
+Brand Guidelines		2	$220	$440
+Website Development		2	$55	$275
+Typography + Color Scheme	5	$250	$500
+
+Sub-total: $1,735
+Tax: $55
+Total: $1,680
+
+Thank you for Purchase!

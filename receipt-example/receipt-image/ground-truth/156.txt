@@ -1,0 +1,22 @@
+Liceria
+Spa Boutique
+
+Invoice to
+Shawn Garcia
+306 NW 7th St
+Fairfield, Illinois(IL), 62837
+
+Invoice Date: 01/02/2021
+No.455657888
+
+Description Price Total
+Logo Design $100 $100
+Webinar Design $100 $100
+Poster Design $150 $150
+Label Design $200 $200
+
+Total $550
+
+Bank Description
+Warner & Spencer Bank
+234-56789-0

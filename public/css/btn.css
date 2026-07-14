@@ -1,0 +1,90 @@
+.btn button {
+    background-color: #3b6749 !important;
+    color: white !important;
+    border: none !important;
+    border-radius: 5px !important;
+    padding: 10px !important;
+    cursor: pointer !important;
+}
+
+.btn.cancel-btn {
+  background-color: #bb1919 !important;
+}
+
+.btn.cancel-btn button{
+  background-color: #bb1919 !important;
+}
+
+.btn.void-btn {
+  background-color: #bb1919 !important;
+}
+
+.btn.void-btn button{
+  background-color: #bb1919 !important;
+  width: max-content;
+}
+
+.btn {
+  padding: 0px 10px !important;
+  display: inline-block !important;
+  background: #3b6749 !important;
+  color: white !important;
+  text-decoration: none !important;
+  transition: 0.35s ease-in-out !important;
+  font-weight: 700 !important;
+  height: 100% !important;
+}
+
+.btn:hover {
+  opacity: 0.9 !important;
+}
+
+.overlay {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  padding: 40px;
+  position: fixed;
+  top: 0;
+  left: 0;
+  background: rgba(0, 0, 0, 0.75);
+  opacity: 0;
+  pointer-events: none;
+  transition: 0.35s ease-in-out;
+  max-height: 100vh;
+  overflow-y: auto;
+}
+.overlay.open {
+  opacity: 1;
+  pointer-events: inherit;
+}
+.overlay .save-btn-modal {
+  background: white;
+  text-align: center;
+  padding: 40px 80px;
+  box-shadow: 0px 1px 10px rgba(255, 255, 255, 0.35);
+  opacity: 0;
+  pointer-events: none;
+  transition: 0.35s ease-in-out;
+  max-height: 100vh;
+  overflow-y: auto;
+}
+.overlay .save-btn-modal.open {
+  opacity: 1;
+  pointer-events: inherit;
+}
+.overlay .save-btn-modal.open .content {
+  transform: translate(0, 0px);
+  opacity: 1;
+}
+.overlay .save-btn-modal .content {
+  transform: translate(0, -10px);
+  opacity: 0;
+  transition: 0.35s ease-in-out;
+}
+.overlay .save-btn-modal .title {
+  margin-top: 0;
+}

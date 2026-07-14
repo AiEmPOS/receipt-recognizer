@@ -1,0 +1,20 @@
+[
+  {
+    "rec_issuedate": "2021-10-14T17:00:00.000Z",
+    "rec_receipt_no": "INV-20211012-0001",
+    "issuer_name": "Example Supplier Company",
+    "rec_type": "Full Tax Invoice",
+    "rec_status": "paid",
+    "rec_net_total": 29720.59,
+    "rec_image": "Image/TaxInvoice.png"
+  },
+  {
+    "rec_issuedate": "2021-10-14T17:00:00.000Z",
+    "rec_receipt_no": "INV-20211012-0001",
+    "issuer_name": "Example Supplier Company",
+    "rec_type": "Full Tax Invoice",
+    "rec_status": "paid",
+    "rec_net_total": 29720.59,
+    "rec_image": "Image/TaxInvoice.png"
+  }
+]

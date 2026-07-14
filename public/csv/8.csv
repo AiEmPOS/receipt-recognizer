@@ -1,0 +1,2 @@
+issuer_name,issuer_branch,issuer_tax_id,issuer_phone1,issuer_address1,issuer_address2,issuer_province,issuer_postcode,cust_name,cust_branch,cust_tax_id,cust_phone1,cust_address1,cust_address2,cust_province,cust_postcode,rec_receipt_no,rec_issuedate,rec_duedate,rec_total,rec_vat,rec_net_total,rec_image
+Kexlar Ltd,0,9165269701804,0993420091,"144 Rama IX Rd, Khwaeng Suan Luang, Khet","Suan Luang,",Bangkok,10250,"Taxion, Inc",0024,8442977479837,,"1399/43 Himmaphan Rd, Pak Nam Pho,",,,,7600091223,2019-04-20,2019-10-30,575.0,40.25,615.25,/upload/8.png

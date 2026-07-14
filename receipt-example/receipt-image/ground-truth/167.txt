@@ -1,0 +1,28 @@
+STUDIO SHODWE
+INVOICE
+
+Invoice to :
+Jonathan Patterson
+120 Morgan Dr
+Zebulon, North Carolina(NC),27597
+
+Due Date : 12/07/2021
+Invoice No : 6576878123
+
+DESCRIPTION QTY PRICE TOTAL
+Logo Design 1 $120 $120
+Website Design 4 $100 $400
+Brand Guidelines 2 $220 $440
+Website Development 5 $55 $275
+Typography + Color Scheme 2 $250 $500
+
+Sub-total : $1,735
+Tax : $55
+Total : $1.680
+
+Terms and Conditions
+Please send payment within 30 days of
+receiving this invoice. There will be 10% interest
+charge per month on late invoice.
+
+Thank you for purchase!

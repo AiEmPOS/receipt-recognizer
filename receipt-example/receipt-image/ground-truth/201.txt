@@ -1,0 +1,23 @@
+INVOICE
+Invoice to :
+Benjamin Shah
+(870) 588-4453
+3835 1st Hwy
+Cherry Valley, Arkansas (AR), 72324
+
+Invoice Date
+15/12/2021
+Invoice No
+45564559
+
+No Description 		Qty	Price	Total
+1 Ui Design		1	$100	$100
+2 Logo Design		1	$100	$100
+3 website design	1	$200	$200
+4 Flyer Design		4 	$100 	$400
+
+Sub Total : $800
+Tax : $50
+Total: $850
+
+Thank you for purchase!

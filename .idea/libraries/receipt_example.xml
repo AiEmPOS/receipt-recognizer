@@ -1,0 +1,9 @@
+<component name="libraryTable">
+  <library name="receipt-example">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/receipt-example.zip!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

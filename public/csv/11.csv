@@ -1,0 +1,2 @@
+issuer_name,issuer_branch,issuer_tax_id,issuer_phone1,issuer_address1,issuer_address2,issuer_province,issuer_postcode,cust_name,cust_branch,cust_tax_id,cust_phone1,cust_address1,cust_address2,cust_province,cust_postcode,rec_receipt_no,rec_issuedate,rec_duedate,rec_total,rec_vat,rec_net_total,rec_image
+Paramount Ltd,0,7849965938867,,"56 Rangsit-Nakhon Nayok 20 Alley,","Prachathipat, Thanyaburi,",Pathum Thani,12130,Olivia Pvt Ltd,0,1160977320318,,"44 Nakhon In Rd, Talat Kwan, Amphoe","Mueang ,",Nonthaburi,11000,3279462051,2019-03-12,2019-09-30,30.0,2.1,32.1,/upload/11.png

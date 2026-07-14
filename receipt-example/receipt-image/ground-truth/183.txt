@@ -1,0 +1,38 @@
+Fashion Store
+LICERIA & CO.
+
+INVOICE
+
+INVOICE TO :
+Henrietta Mitchell
++123-475-4013
+helloereallygreatsite.com
+1952 Mercer Rd Fredonia,
+Pennsylvania(PA),16124
+
+30 Dec 2021
+Invoice No :8146179890
+
+DESCRIPTION	QTY	PRICE	TOTAL
+Slimfit Jeans	 1	$200	$200
+  Color: Blue
+  Size: 30
+Leather Jacket	 1	$250	$450
+  Color: Brown
+  Size: L
+Chelsea Boots	 1	$300 	$350
+  Color: Brown
+  Size: 38
+
+Sub-total : $1,000
+Delivery : $50
+Total: $1,050
+
+Payment Info :
+Bank Name : Liceria & Co.
+Bank Account : 1234567890
+
+Thanks For Your Purchase
+Terms and Conditions :
+Please send payment within 30 days of receiving this invoice. There will be 10% interest
+charge per month on late invoice.

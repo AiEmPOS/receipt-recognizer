@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<head>
+  <title>test</title>
+  <link rel="stylesheet" href="/css/btn.css">
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.4.1/jquery.min.js"></script>
+  <script src="/js/test.js"></script>
+  <script src="/js/select2.min/js"></script>
+  <script>
+    $(document).ready(function () {
+      $('.dropdown').select2({
+          placeholder: "Search"
+      });
+    });
+  </script>
+</head>
+
+<body style="display: flex;">
+  <button class="test">test</button>
+  <select class="dropdown" id="dropdown" name="search-box">
+    <option value=""></option>
+    <option value="2022010001">2022010001</option>
+    <option value="Example Supplier Company">Example Supplier Company</option>
+    <option value="INV-20211012-0001">INV-20211012-0001</option>
+    <option value="Nitwarit Part., Ltd.">Nitwarit Part., Ltd.</option>
+  </select>
+</body>
+
+<script>
+  // $(".modal").each(function () {
+  //   $(this).wrap('<div class="overlay"></div>');
+  // });
+
+  // $(".open-modal").on("click", function (e) {
+  //   e.preventDefault();
+  //   e.stopImmediatePropagation;
+
+  //   var $this = $(this),
+  //     modal = $($this).data("modal");
+
+  //   $(modal).parents(".overlay").addClass("open");
+  //   setTimeout(function () {
+  //     $(modal).addClass("open");
+  //   }, 350);
+
+  //   $(document).on("click", function (e) {
+  //     var target = $(e.target);
+
+  //     if ($(target).hasClass("overlay")) {
+  //       $(target)
+  //         .find(".modal")
+  //         .each(function () {
+  //           $(this).removeClass("open");
+  //         });
+  //       setTimeout(function () {
+  //         $(target).removeClass("open");
+  //       }, 350);
+  //     }
+  //   });
+  // });
+
+  // $(".close-modal").on("click", function (e) {
+  //   e.preventDefault();
+  //   e.stopImmediatePropagation;
+
+  //   var $this = $(this),
+  //     modal = $($this).data("modal");
+
+  //   $(modal).removeClass("open");
+  //   setTimeout(function () {
+  //     $(modal).parents(".overlay").removeClass("open");
+  //   }, 350);
+  // });
+</script>

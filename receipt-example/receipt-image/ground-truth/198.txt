@@ -1,0 +1,31 @@
+STUDIO
+FUNNUT
+
+INVOICE
+
+Invoice Number :
+212182818
+Due Date : 05 May, 2021
+Invoice Date : 02 May, 2021 
+
+Invoice to:
+Alfredo Torres
+(847) 566-3203
+722 NW Holcomb Dr
+Mundelein, Illinois(IL), 60060
+
+QUANTITY	ITEM DESCRIPTION	PRICE	AMOUNT
+2		Packaging Design	$25.00	$50.00
+3		Sticker Design		$10.00	$30.00
+2		Brochure Design		$15.00	$30.00
+2		Magazine Design		$75.00	$150.00
+2		CV Resume Design	$15.00	$30.00
+2		Invoice Design		$10.00	$20.00
+2		Social Media Design	$30.00	$30.00
+
+SUBTOTAL : $340.00
+TAX : $34.00
+TOTAL : $374.00
+
+Thank for your
+business with us !

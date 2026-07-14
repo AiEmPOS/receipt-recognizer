@@ -1,0 +1,26 @@
+Invoice
+Invoice no:7831897298
+Invoice To :
+Helene Paquet
+1210 Morrow,
+Georgia(GA),30260
+
+Phone Number:
+123-456-7890
+Invoice Date :
+November 29, 2021
+
+Description	Qty	Price	Amount
+Laptop		1	$120.00	$120.00		
+Monitor		2	$120.00	$240.00	
+Case Monitor	2	$40.00	$240.00	
+
+Subtotal $600.00
+Discount $10.00
+Total $590.00
+
+Payment Method
+Card Payment : 123-456-7890
+
+E-mail Address
+hello@reallygreatsite.com

@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+
+<head lang="en">
+  <title>Receipt Recognizer</title>
+  <link rel="stylesheet" href="/css/home.css" />
+  <link rel="stylesheet" href="/css/navbar.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300&display=swap" rel="stylesheet" />
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.4.1/jquery.min.js"></script>
+  <script src="/js/nav-login-status.js"></script>
+</head>
+
+<body>
+  <style>
+    body {
+      background-image: url("/image/HomePage.png");
+      background-repeat: no-repeat;
+      background-attachment: fixed;
+      background-size: 100% 100%;
+    }
+  </style>
+
+  <div class="navbar">
+    <nav>
+      <div class="logo">
+        <img class="Nitro" src="/image/logo.png" alt="Logo" />
+      </div>
+      <ul>
+        <!--bold style and add link (xxxxx.html)-->
+        <div id="login-components">
+        </div>
+
+        <li>
+          <a href="/collection"><b>Receipt Collection</b></a>
+        </li>
+        <li>
+          <a href="/create-template"><b>Template</b></a>
+        </li>
+        <li>
+          <a href="/upload"><b>Upload Receipt</b></a>
+        </li>
+        <li>
+          <a href="/home"><b>Home Page</b></a>
+        </li>
+      </ul>
+    </nav>
+  </div>
+
+  <div class="row">
+
+    <div class="Intro">
+      <p style="font-size:60px" float="left"><b>Receipt<br>Recognizer</b></p>
+      <h3>
+        This program is for scan , create and receive the receipt for the new
+        accountant and company.
+      </h3>
+    </div>
+
+  </div>
+
+  <h3 style="font-size:40px;position: relative;left: 70%;">Feature</h3>
+  <div class="upload-receipt">
+    <div class="home-scan" style="float:left;">
+      <a href="/upload">
+        <img src=/image/home_scan.png alt="login" width="80px" height="80px">
+      </a>
+    </div>
+    <div style="text-align: left;padding-left:5%;font-size: 18px;">
+      <div style="font-size: 20px; background-color: #fff1e7;padding:5px;width:fit-content;border-radius:10px;">
+        <b>Scan Receipt</b>
+      </div>
+      &nbsp&nbsp&nbsp&nbsp<b>can receipt by using OCR technology</b>
+    </div>
+  </div>
+
+
+  <div class="template">
+    <div class="home-create" style="float:left;">
+      <a href="/create-template">
+        <img src=/image/home_create.png alt="login" width="80px" height="80px">
+      </a>
+    </div>
+    <div style="text-align: left;padding-left: 5%;font-size: 18px;">
+      <div style="font-size: 20px; background-color: #fff1e7;padding:5px;width:fit-content;border-radius:10px;">
+        <b>Create Template</b>
+      </div>
+      &nbsp&nbsp&nbsp&nbsp<b>Create receipt by Company</b>
+    </div>
+  </div>
+
+  <div class="receipt-collection">
+    <div class="home-collect" style="float:left;">
+      <a href="/collection">
+        <img src=/image/home_collect.png alt="login" width="80px" height="80px">
+      </a>
+    </div>
+    <div style="text-align: left;padding-left: 5%;font-size: 18px;">
+      <div style="font-size: 20px; background-color: #fff1e7;padding:5px;width:fit-content;border-radius:10px;">
+        <b>Receipt Collection</b>
+      </div>
+      &nbsp&nbsp&nbsp&nbsp<b>Collecting and processing of receipts</b>
+    </div>
+  </div>
+
+  <div class="image-bill">
+    <img class="Nitro" src="/image/bill.png" alt="Logo" />
+  </div>
+
+</body>

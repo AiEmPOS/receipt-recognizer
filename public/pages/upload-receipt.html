@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<head>
+    <html lang="en">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Upload Receipt</title>
+    <link href="./bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-+0n0xVW2eSR5OomGNYDnhzAbDsOXxcvSN1TPprVMTNDbiYZCxYbOOl7+AMvyTG2x" crossorigin="anonymous">
+    <link rel="stylesheet" href="/css/upload.css">
+    <link rel="stylesheet" href="/css/navbar.css">
+    <script src="/js/upload-receipt.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300&display=swap" rel="stylesheet">
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.4.1/jquery.min.js"></script>
+    <script src="/js/nav-login-status.js"></script>
+</head>
+
+<body>
+  <style>
+    body {
+      background-image: url("/image/bg.png");
+      background-repeat: no-repeat;
+      background-attachment: fixed;
+      background-size: 100% 100%;
+    }
+  </style>
+
+    <div class="navbar">
+      <nav>
+        <div class="logo">
+          <img class="Nitro" src="/image/logo.png" alt="Logo" />
+        </div>
+        <ul>
+          <!--bold style and add link (xxxxx.html)-->
+          <div id="login-components">
+          </div>
+  
+          <li>
+            <a href="/collection"><b>Receipt Collection</b></a>
+          </li>
+          <li>
+            <a href="/create-template"><b>Template</b></a>
+          </li>
+          <li>
+            <a href="/upload"><b>Upload Receipt</b></a>
+          </li>
+          <li>
+            <a href="/home"><b>Home Page</b></a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+
+    <section>
+        <div class="content-table" align="center">
+          <form action="/create-from-upload" method="post" enctype="multipart/form-data">
+            <table>
+                <tr class="box-head">
+                    <th colspan="2" style="padding-left: 5%;"><h1>Upload Receipt</h1></th>
+                    <th colspan="1" style="padding-left: 3%;">   
+                    <input type="submit" value="Scan"> 
+                </tr>
+                <tr class="THeader">
+                    <th width="50%" align="left" style="padding-left: 4%; border-left: 20px solid #FDF9F6" bgcolor="#FFF1E7">
+                        <h4 style="letter-spacing: 2px;">Upload Receipt</h4>
+                        <div class="space">
+                            <img src="/image/receipt.png"><br><br>
+                        </div>    
+                        <input type="file" accept="image/*" name="fileToUpload" onchange="loadFile(event)" required style="
+                          margin-left: 18%;
+                          width: 50%;
+                        ">    
+                    </th>
+                    <th width="35%" align="left" bgcolor="#DCE9D2" style="padding-left: 1%;">
+                        <h4 style="letter-spacing: 2px;">Preview</h4>
+                        <img id="output" width="485px" height="700px"></th>
+                        
+                    <th width="15%" align="left" bgcolor="#94af9e" style="padding-left: 1%; border-right: 20px solid #FDF9F6;">
+                        <h4 style="letter-spacing: 2px;"><!---Page1---></h4></th>
+                </tr>
+            </table>
+          </form>
+            
+    </section>
+    
+</body>
+

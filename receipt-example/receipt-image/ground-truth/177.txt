@@ -1,0 +1,32 @@
+INVOICE 
+
+AROWWAI
+INDUSTRIES
+
+Invoice No : 0728812345
+Date : 01/01/2022
+
+Invoice to :
+Cahaya Dewi
+(660)425-8282
+1522 Hillcrest Dr
+Bethany, Missouri(MO), 64424
+
+Description Oty Price Total
+Saw 2 $50 $100
+Toolbox 1 $50 $50
+Safety Glasses 1 $50 $50
+Shovel 2 $50 $100
+
+Sub Total : $300
+Tax : $10
+Total : $310
+
+Payment Method
+Bank Name : reallygreatsite
+Account No : 1234567890
+
+THANK YOU
+FOR PURCHASE!
+
+Kimberly Nguyen

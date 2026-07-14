@@ -1,0 +1,23 @@
+Invoice
+
+Invoice to :
+Claudia Alves
+6 Park Ave
+Lindale, Georgia(GA), 30147
+
+Invoice Date
+13/12/2021
+Invoice No
+8953553419
+
+Description	 Qty	Price	Total
+Logo Design	  2	$20	$40
+Web Design	  1	$10	$10
+Flyer Design  4	$40	$40
+Ui Design 	  1	$20	$20
+
+Sub Total : $110
+Tax : $10
+Total: $130
+
+Thank you for purchase!

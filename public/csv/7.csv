@@ -1,0 +1,2 @@
+issuer_name,issuer_branch,issuer_tax_id,issuer_phone1,issuer_address1,issuer_address2,issuer_province,issuer_postcode,cust_name,cust_branch,cust_tax_id,cust_phone1,cust_address1,cust_address2,cust_province,cust_postcode,rec_receipt_no,rec_issuedate,rec_duedate,rec_total,rec_vat,rec_net_total,rec_image
+"DevPub Co.,Ltd",0,3131660667408,024576001,"110 Charoen Nakhon Rd, Khlong San,",,Bangkok,10600,"MiniFuel Co.,Ltd",0,8083376320604,660667408,"50 Sukhumvit Rd, Phra Khanong,","Khlong Toei,",Bangkok,10260,,,,480.0,33.6,513.6,/upload/7.png

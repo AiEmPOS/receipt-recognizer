@@ -1,0 +1,2 @@
+issuer_name,issuer_branch,issuer_tax_id,issuer_phone1,issuer_address1,issuer_address2,issuer_province,issuer_postcode,cust_name,cust_branch,cust_tax_id,cust_phone1,cust_address1,cust_address2,cust_province,cust_postcode,rec_receipt_no,rec_issuedate,rec_duedate,rec_total,rec_vat,rec_net_total,rec_image
+"From: Rideo Co., Ltd",0,5741408848274,001569517,"111 S Sathorn Rd, Yan Nawa, Sathon,",,Bangkok,10120,"To: Giggling Platypus Co., Ltd",0003,2177063014916,0898012568,"111 S Sathorn Rd, Yan Nawa, Sathon,",,Bangkok,10120,,2020-11-25,2021-05-30,200.0,14.0,214.0,/upload/12.png

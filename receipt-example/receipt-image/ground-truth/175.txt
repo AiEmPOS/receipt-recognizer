@@ -1,0 +1,33 @@
+INVOICE
+
+Invoice to :
+Chiaki Sato
+(276) 621-9907
+156 Davis Cemetery Rd
+Wytheville, Virginia(VA), 24382
+
+Invoice No : 754211369
+Date : 13/12/2021
+
+Description Qty Price Total
+Flyer Design 1 $50 $50
+Logo Design 2 $50 $100
+Website design 1 $50 $50
+Cover Design 3 $50 $150
+
+Sub Total : $350
+Tax : $5
+Total : $355
+
+Payment Method
+Bank Name : reallygreatsite
+Account No : 1234567890
+
+Thank you for purchase!
+
+Contact Us
++123-456-7890
+123 Anywhere St., Any City, ST 12345
+www.reallygreatsite.com
+
+Kimberly Nguyen

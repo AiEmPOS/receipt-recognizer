@@ -1,0 +1,32 @@
+Arowwai Industries
+INVOICE
+
+Invoice To :
+Juliana Silva
+(608) 897-8178
+3951
+Brodhead, Wisconsin(w1), 53520
+
+Invoice Date: 12/09/2021
+Invoice No: 123456789
+
+Description Price Qty Total
+Logo Design $30 10 $300
+Packaging Design $35 5 $175
+Banner Design $25 7 $175
+Social Media Kit $40 6 $240
+Mobile Kit Template $45 4 $180
+
+Payment Method :
+Arowwai Industries
+Bank Code: 12345
+Account No : 1234567890
+
+Sub Total : $1.070
+Tax : $0
+Total : $1.070
+
+Thank you for purchase! 
+
+Taylor Alonso
+Administrator

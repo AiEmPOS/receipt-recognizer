@@ -1,0 +1,24 @@
+Ingoude Company
+INVOICE
+
+Invoice to :
+Kimberly Nguyen
+12(903)645-2973
+90 County Rd #1124
+Daingerfield, Texas(Tx), 75638
+
+Invoice no : 77618
+Date : 12 August 2021
+
+Description Unit Price Quantity Total
+Watercolor Design $30.00 10 $300.00
+Packaging Design $35.00 5 $175.00
+Vector Design $25.00 7 $175.00
+Social Media Kit $40.00 6 $240.00
+Mobile Kit Template $45.00 4 $180.00
+
+Sub Total : $1.070.00
+Tax : $0
+Total : $ 1.503.00
+
+Thank you for purchase!

@@ -1,0 +1,2 @@
+issuer_name,issuer_branch,issuer_tax_id,issuer_phone1,issuer_address1,issuer_address2,issuer_province,issuer_postcode,cust_name,cust_branch,cust_tax_id,cust_phone1,cust_address1,cust_address2,cust_province,cust_postcode,rec_receipt_no,rec_issuedate,rec_duedate,rec_total,rec_vat,rec_net_total,rec_image
+Invoice Number,0,1234567890123,662123455,12/34 example road example,,,,ROW,,1234567890124,0211015000,12/35 example road example,,,,,2021-10-15,2021-10-30,27776.25,1944.34,29720.59,/upload/TaxInvoice.png

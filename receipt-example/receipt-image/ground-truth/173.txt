@@ -1,0 +1,29 @@
+Salford & Co.
+Design Studio
+
+4 Cynwyd Dr
+Burlington, New Jersey(NJ), 08016
+
+INVOICE NO. 3110-01
+
+DATE:31/10/2021
+
+ITEM DESCRIPTION QTY PRICE TOTA
+Website Design 30 $25.00 $750.00
+Icon Design 50 $10.00 $500.00
+lllustration 10 $15.00 $150.00
+Presentation Template 50 $7.00 $350.00
+
+SUB TOTAL $1,750.00
+TAX (10%) $175.00
+GRAND TOTAL $1,925.00
+
+PAYABLE TO
+Mr. Howard Ong
+123 Anywhere St., Any City
+
+BANK DETAILS
+Salford & Co.
+123-456-7890
+
+123-456-7890 hello@reallygreatsite.com reallygreatsite.com

@@ -1,0 +1,33 @@
+INVOICE
+
+Invoice to :
+Juliana Silva
+(440) 232-0206
+5999 Bear Creek Dr
+Bedford, Ohio(OH), 44146
+
+Invoice No : 89574589
+Date : 3/7/2021
+
+Description Qty Price Total
+Wallet 1 $50 $50 
+Lanyard 2 $50 $100  
+Bracelet 1 $50 $50 
+Shoes 3 $50 $150 
+
+Payment Method
+Bank Name : reallygreatsite
+Account NO : 1234567890
+
+Sub Total : $350
+Tax : $5
+Total : $355
+
+Contact Us
++123-456-7890
+hello@reallygreatsite.com
+www.reallygreatsite.com
+
+Thank you for purchase!
+
+Yael Amari

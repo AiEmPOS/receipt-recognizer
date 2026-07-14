@@ -1,0 +1,26 @@
+INVOICE
+No.5163-5672
+
+INVOICE TO:
+Fauget
+13510 Vacek St
+Santa Fe, Texas(TX), 77517
+Telp. 409-925-8270
+
+Invoice Date: 8 May 2021
+
+Item Description	Qty	Price	Total
+Graphic Design		02	$300	$300
+Logo Studies		02	$200	$500
+Invoice Design		02	$250	$750
+Logo Design		01	$500	$1250
+Web Design		01	$500	$1750
+
+Subtotal 	$1750
+Tax (15%) 	$262.5
+GRAND TOTAL	$2012.5
+
+PAYMENT INFORMATION:
+Bank Name: Wardiere Inc
+Bank No: 123-456-7890
+Email: hello@reallygreatsite.comss

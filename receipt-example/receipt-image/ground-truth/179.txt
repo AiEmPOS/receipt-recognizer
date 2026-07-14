@@ -1,0 +1,23 @@
+RIMBERIO CO
+apparel
+INVOICE NO 6789037890
+Date December 22, 2021
+
+Description 		Qty 	Price 	Total
+Black Shoes		1	$10.00	$10.00
+Gray T-shirt		1	$11.00	$11.00
+Blue Long Pants		1	$15.00	$15.00
+Navy Short Jeans	1	$21.00	$21.00
+Long-sleeved Shirt	1	$17.00	$17.00
+
+Total: $74:00
+Tax : $5:00
+Discount: $10:00
+Grand Total : $69:00
+
+Bill to :
+Avery Davis
+715 Windsor Rd
+Red Lion, Pennsylvania(PA),17356
+
+Thank You For Your Purchase

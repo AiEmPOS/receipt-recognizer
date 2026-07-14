@@ -1,0 +1,28 @@
+SHIRTEE, CO. 
+INVOICE
+
+to :
+MARCELINE ANDERSON
+103110th Ave NE
+Thompson, North Dakota(ND), 58278
+701-772-2568
+
+Invoice No :12560-123-456
+Date : November 12th, 2021
+
+SERVICE			QTY	PRICE	TOTAL
+Caffe Latte		$30.00	10	$300.00
+Caffe Mocha		$35.00	5	$175.00
+Vanilla Cream		$25.00	7	$175.00
+Green Tea Cream		$40.00	6	$240.00
+Asian Dolce Latte	$45.00	4	$180.00
+
+Sub Total : $1,070.00
+Tax : $0
+Total: $1,503.00
+
+Thank you for purchase!
+Terms and Conditions
+Please send payment within 30 days of receiving
+this invoice. There will be 10% interest charge per
+month on late invoice.

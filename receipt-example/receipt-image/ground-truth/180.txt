@@ -1,0 +1,30 @@
+Larana, Inc.
+
+INVOICE
+
+INVOICE TO :
+ALFREDO TORRES
+A : 7785 Green Valley Dr Mohave Valley,
+Arizona(AZ), 86440
+w :www.reallygreatsite.com
+P:+123-768-4942
+
+Invoice No : 1240-5545
+Date : 12/07/2021
+
+SERVICE			QTY	PRICE	TOTAL
+Family photograph	3	$1.50	$4.50
+Wedding Photograph	6	$1.50	$9.50
+Personal Photograph	4	$2.75	$11.00
+Personal Photograph	4	$2.75	$11.00
+Album & Print		4	$1.25	$2.50
+
+Sub-total : $38.00
+Tax: $2.00
+Total: $40.00
+
+
+Terms and Conditions :
+Please send payment within 30 days of
+receiving this invoice. There will be 10% interest
+charge per month on late invoice.

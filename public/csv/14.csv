@@ -1,0 +1,2 @@
+issuer_name,issuer_branch,issuer_tax_id,issuer_phone1,issuer_address1,issuer_address2,issuer_province,issuer_postcode,cust_name,cust_branch,cust_tax_id,cust_phone1,cust_address1,cust_address2,cust_province,cust_postcode,rec_receipt_no,rec_issuedate,rec_duedate,rec_total,rec_vat,rec_net_total,rec_image
+From: Streetiot Pvt Ltd,0,1541921594497,025660701,"195/9 Rama 9 Rd, Huai Khwang,","Huai Khwang,",Bangkok,10310,Greta Ltd,0,1714593606309,025698018,"9 Nong Sim Rd, Borabue District,",,Maha Sarakham,44130,,2021-05-09,2021-11-30,315.0,22.05,337.05,/upload/14.png
